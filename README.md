@@ -35,7 +35,9 @@ ShortPaws Router 0.8.11 поставляется с Xray-rust для ARM64 (`aar
 Зеркало: **https://download.pupsinator.ru**. Установка без обращения к GitHub:
 
 ```sh
-wget -O /tmp/shortpaws-router-install.sh https://download.pupsinator.ru/v0.8.11/install.sh && sh /tmp/shortpaws-router-install.sh
+wget -O /tmp/shortpaws-router-install.sh https://download.pupsinator.ru/v0.8.12/install.sh &&
+printf '%s  %s\n' 'fb07ec5d52eed3091922da7f69ba4d1c11997b0596c5c28310fc8cc0d4d1c35d' '/tmp/shortpaws-router-install.sh' | sha256sum -c - &&
+sh /tmp/shortpaws-router-install.sh
 ```
 
 На зеркале размещены тот же установщик, файлы клиента и ядра с теми же контрольными суммами. Загрузки и проверка обновлений сначала используют собственное зеркало, затем GitHub как резерв. Доступность конкретного домена всё равно зависит от сети провайдера.
